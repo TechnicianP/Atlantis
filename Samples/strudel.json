@@ -2629,5 +2629,9 @@
     "breakcore/evenmorebreaks/v0x/tryintokeepmy.wav",
     "breakcore/evenmorebreaks/v0x/tryintokeepmy4.wav",
     "breakcore/evenmorebreaks/v0x/youwannahateme.wav"
+  ],
+  "bass": [
+    "bass/808 trimmed.wav",
+    "bass/VDM_808_bass_8_TL_01.wav"
   ]
 }
